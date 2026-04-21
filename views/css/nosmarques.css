@@ -1,0 +1,233 @@
+/**
+ * Styles pour la page Nos Marques
+ */
+
+/* Conteneur principal */
+.nosmarques-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Introduction */
+.nosmarques-intro {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.nosmarques-intro .intro-text {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.nosmarques-intro .brands-count {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Sommaire */
+.nosmarques-toc {
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.nosmarques-toc .toc-letter-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.nosmarques-toc .toc-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.nosmarques-toc .toc-letter:hover {
+    background-color: #0056b3;
+    transform: scale(1.1);
+}
+
+/* Sections par lettre */
+.brand-letter-section {
+    margin-bottom: 40px;
+    padding-top: 20px;
+}
+
+.letter-heading {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #007bff;
+}
+
+.letter-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 50%;
+}
+
+/* Grille des marques */
+.brands-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Carte de marque */
+.brand-card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    transition: box-shadow 0.2s ease;
+}
+
+.brand-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.brand-header {
+    margin-bottom: 15px;
+}
+
+.brand-name {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.brand-name a {
+    color: #333;
+    text-decoration: none;
+}
+
+.brand-name a:hover {
+    color: #007bff;
+}
+
+/* Logo de la marque */
+.brand-logo {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.brand-logo img {
+    max-width: 100%;
+    height: auto;
+    max-height: 80px;
+    object-fit: contain;
+}
+
+/* Descriptions */
+.brand-description-short {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.brand-description {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Actions */
+.brand-actions {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.brand-actions .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.brand-actions .btn:hover {
+    background-color: #0056b3;
+    color: #fff;
+}
+
+/* Retour au sommaire */
+.back-to-top {
+    display: inline-block;
+    margin-top: 20px;
+    color: #007bff;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.back-to-top:hover {
+    text-decoration: underline;
+}
+
+/* Alert */
+.alert {
+    padding: 15px 20px;
+    border-radius: 4px;
+    margin: 20px 0;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nosmarques-container {
+        padding: 10px;
+    }
+
+    .brands-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nosmarques-toc .toc-letter-list {
+        gap: 5px;
+    }
+
+    .nosmarques-toc .toc-letter {
+        width: 30px;
+        height: 30px;
+        font-size: 0.8rem;
+    }
+
+    .letter-badge {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+}

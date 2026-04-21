@@ -1,0 +1,10 @@
+# Configuration des routes du module NosMarques
+# Ces routes définissent les URLs accessibles
+
+# Route pour la page /nos-marques
+module_nosmarques_brands:
+    path: /nos-marques
+    methods: [GET]
+    defaults:
+        _controller: 'NosMarques\PrestaShop\Module\FrontBrandsController'
+        _legacy_controller: 'NosMarquesBrandsModuleFrontController'

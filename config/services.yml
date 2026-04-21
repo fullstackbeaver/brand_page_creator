@@ -1,0 +1,18 @@
+# Services PrestaShop pour le module NosMarques
+
+services:
+  # Service de gestion des marques
+  nosmarques.brand_service:
+    class: 'NosMarques\Service\BrandService'
+    arguments:
+      - '@prestashop.adapter.context'
+    public: true
+
+  # Contrôleur frontal pour les marques
+  nosmarques.controller.front.brands:
+    class: 'NosMarquesBrandsModuleFrontController'
+    parent: 'prestashop.controller.front'
+    arguments:
+      - '@nosmarques.brand_service'
+    tags:
+      - { name: 'prestashop.front.controller', route: 'module-nosmarques-brands' }
